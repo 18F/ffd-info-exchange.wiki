@@ -22,8 +22,8 @@ We also put together a list of what would have to be true in order to move from 
 
 1. What we design would have to be legal according to the Privacy Act of 1974 and its amendment, the Computer Matching and Privacy Protection Act of 1988.  
 2. Agencies would have to be willing to share and accept data from each other. 
- 2a. Evidence from the large number of active interagency Computer Matching Agreements, mostly for purposes of validating benefit eligibility of one kind or another, seems to show the core question here is already validated. 
- 2b. Ideally, we’d like to see agencies be willing to refine their data requests so that only those fields that are actually needed are retrieved and transferred as information is shared. (Note: While we don’t consider this a prerequisite for moving from Alpha to Beta, we’d love to see this happen before the Alpha phase concludes.) 
+2a. Evidence from the large number of active interagency Computer Matching Agreements, mostly for purposes of validating benefit eligibility of one kind or another, seems to show the core question here is already validated. 
+2b. Ideally, we’d like to see agencies be willing to refine their data requests so that only those fields that are actually needed are retrieved and transferred as information is shared. (Note: While we don’t consider this a prerequisite for moving from Alpha to Beta, we’d love to see this happen before the Alpha phase concludes.) 
 3. The public would have to be willing, in principle, to authorize the sharing of data. 
 4. We would have to understand or have a plausible hypothesis for the role of GSA in information sharing between non-GSA agencies. 
 5. Agency systems would have to have the capability to match information at the individual record level, securely, and in real time. In addition, they’d need to be able to support the minimal data retrieval principle outlined in 2.b. 
