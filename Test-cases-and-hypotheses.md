@@ -55,8 +55,8 @@ One additional point to note: As we conduct research and formulate new questions
 ### Hypotheses related to users
 
 * Most users have a comparatively limited knowledge of privacy settings, permissions, and the ins and outs of information sharing; for this reason, we’ll need to provide a moderate amount of contextualizing information.
-* Most users are skeptical of agencies sharing information with one another; therefore, we’ll need to do a good amount of work explaining the benefits of sharing and building trust with our users.
-* Despite not being thrilled about agencies sharing information, most users are unlikely to read large blocks of body copy; to accommodate this, we should strive to keep body copy short and communicate main ideas through precisely worded headings.
+* Although users may recognize the benefits of information sharing between agencies, they still have some apprehensions about the process and may need to be “sold” on the idea; therefore, we’ll need to do a good amount of work highlighting the benefits of sharing and building trust with our users (revised 11/23/16). 
+* Despite having hesitations about agencies sharing information, most users are unlikely to read large blocks of body copy; to accommodate this, we should strive to keep body copy short and communicate main ideas through precisely worded headings (revised 11/23/16).
 * Most users are hesitant to share personal information and are concerned about their information being inappropriately shared and stored; for this reason, we should use a more formal, official, and straightforward tone (more serious than 18F’s standard conversational tone). This isn’t to say that our tone shouldn’t be friendly; rather, it should be official, friendly, and reassuring.
 
 ### Questions regarding agencies
