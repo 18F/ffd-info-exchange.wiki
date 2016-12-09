@@ -59,6 +59,13 @@ One additional point to note: As we conduct research and formulate new questions
 * Despite having hesitations about agencies sharing information, most users are unlikely to read large blocks of body copy; to accommodate this, we should strive to keep body copy short and communicate main ideas through precisely worded headings (revised 11/23/16).
 * Most users are hesitant to share personal information and are concerned about their information being inappropriately shared and stored; for this reason, we should use a more formal, official, and straightforward tone (more serious than 18F’s standard conversational tone). This isn’t to say that our tone shouldn’t be friendly; rather, it should be official, friendly, and reassuring.
 
+### Additional hypotheses (added 12/9/16)
+
+After completing our first round of testing, the team came up with additional user-focused hypotheses based on our research findings. These hypotheses informed our second round of research:
+
+* Users would feel more confident with data sharing if they had more information about the data that is being shared, how it will be used, and how it will be stored (or discarded).
+* Users will be more likely to engage in data sharing to unlock additional government services when there is no additional information required beyond the information they’ve already provided.
+
 ### Questions regarding agencies
 
 * What drivers would encourage agencies to share information with one another? What factors would absolutely quelch agencies’ motivation to share information?
