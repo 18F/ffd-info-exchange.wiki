@@ -2,7 +2,7 @@ During the week of 12/19/2016, we conducted our second round of prototype testin
 
 We based our second prototype on the idea of offering optional government services to someone who had just completed their N-400 (Application for Naturalization). Users would be able to apply for a U.S. passport, TSA PreCheck, or an official name change using data from their N-400 form and providing a limited amount of additional information. A streamlined process such as this could potentially save time for users who were going to apply for these services after their naturalization was complete. 
 
-**In this second round of research, we tested the following hypotheses: **
+**In this second round of research, we tested the following hypotheses:**
 
 * Most users have a comparatively limited knowledge of privacy settings, permissions, and the ins and outs of information sharing; for this reason, we’ll need to provide a moderate amount of contextualizing information.
 
@@ -16,7 +16,7 @@ We based our second prototype on the idea of offering optional government servic
 
 * Users will be more likely to engage in data sharing to unlock additional government services when there is no additional information required beyond the information they’ve already provided.
 
-**The following are some high-level conclusions from this round of testing: **
+**The following are some high-level conclusions from this round of testing:**
 
 * Participants were generally eager to share their information if sharing meant making the application process for the optional services easier, but they were left with some unanswered questions. Knowing that applications for these optional services often cost money, participants wanted to know what the associated cost(s) would be and when they would be expected to pay for their applications if the service was contingent on their N-400 being approved first. Participants were also worried about add-on services slowing down the processing time.
 
